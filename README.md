@@ -1,5 +1,11 @@
 <p align="center">
-  <a href="https://youtu.be/uMYv5OYjl1Y"><img src="docs/images/readme-header.png" width="830" alt="PlusOne. Buyers just talk. PlusOne keeps every order right, and collects with PayPal."></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/plusone-logo-dark.svg"><img src="docs/images/plusone-logo.svg" height="64" alt="PlusOne"></picture>
+</p>
+
+<p align="center">Buyers just talk. PlusOne keeps every order right, and collects with PayPal.</p>
+
+<p align="center">
+  <a href="https://devpost.com/software/plusone-g8lj27"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/readme-award-dark.png"><img src="docs/images/readme-award.png" width="606" alt="PayPal AI Hackathon: 2nd Place Globally, $8,000, out of 4,787 projects. Best Use of Render: 3rd Place."></picture></a>
 </p>
 
 <p align="center">
@@ -9,11 +15,25 @@
   <a href="#how-it-works"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/readme-how-dark.png"><img src="docs/images/readme-how.png" height="52" alt="How it works"></picture></a>
 </p>
 
-![The buyer's live room: the host holds up the rattan bag and the price label follows by itself. Aisha typed "the blue one from before, M", then "tukar L, jangan tambah" (Malay: change to L, don't add another), and her parcel holds one Linen Wrap Dress in Blue L](docs/images/buyer-live.jpg)
-
-Small sellers sell clothes, snacks and handmade things on live video. Their buyers don't fill in order forms. They type "+1", "the blue one from before, M", "change that to L, don't add another", "if no M forget it", in English, Malay, Chinese or Thai, all at once. Today the seller scrolls back through the chat after the live and rebuilds the orders by hand, and the buyers who said +1 and never paid keep items off sale.
+Small sellers sell clothes, snacks and handmade things on live video. Their buyers don't fill in order forms. They type "+1", "the blue one from before, M", "change that to L, don't add another", "if no M forget it", in English, Malay, Chinese or Thai, all at once. After the live, the seller scrolls back through the chat and rebuilds the orders by hand, and the buyers who said +1 and never paid keep items off sale.
 
 PlusOne sits in the seller's own live page. It follows what is on screen and what each buyer said before, keeps one correct parcel per buyer, asks only when it really can't tell, and collects with PayPal. The host just sells.
+
+## What you see
+
+**Buyers** see the live video with the chat over it and the price on a shelf label. A name is all it takes to join; PayPal brings the email and address at checkout. Everything they order in one live goes in **one parcel**, drawn as the shipping label it will become: paid items marked PAID, what's still held adding up at the bottom with the time left and one button to pay. PlusOne replies privately, in their language.
+
+Below, the host is holding up a bag when Aisha types "the blue one from before, M". PlusOne finds the dress shown earlier. Then she changes it to L in Malay, and her parcel still holds one dress.
+
+https://github.com/user-attachments/assets/7a8e166b-9f50-4553-82a6-5e0c8f198dff
+
+**Saved PayPal and auto-pay.** At the first checkout a buyer can save their PayPal with the shop; the next order is one tap, with no PayPal window. Or they turn on auto-pay for this live, up to $50, $100 or $200: "+1 the rattan bag" is then paid within that limit, 15 seconds after the order last changed, so "and the scarf too" joins the same payment. While PlusOne is asking them something, auto-pay waits for the answer: here Aisha adds a scarf that comes in two prints, and nothing is charged until she picks one.
+
+https://github.com/user-attachments/assets/1fb63e4e-b048-46b7-ad8c-6db42f69d857
+
+**The seller** sees tonight's orders as three manifests on a packing table: waiting to pay, paid and ready to pack, sent. The few things only a person can decide sit on red packing tape across the top (a question the shop's policies don't answer, a refund request), with Reply right there. The host can just talk: "dress and blouse together, five dollars off" becomes a card to apply. With **Let PlusOne watch** on, whatever the host holds up to the camera goes on screen for buyers. **Ask PlusOne** sits at the bottom of the table.
+
+![The seller's packing table during a busy minute: a buyer's question on the red tape, five orders waiting to pay, one cancelled](docs/images/seller-book.jpg)
 
 ## Try it in a minute
 
@@ -26,9 +46,9 @@ No real money moves (PayPal Sandbox). The shop resets itself after half an hour 
 
 ## How it's different
 
-Comment-selling tools are common: CommentSold and SoldLive in the US, SHOPLINE in Hong Kong and Taiwan, EasyStore and BigSeller in Southeast Asia. They turn comments into orders, hold carts, run waitlists and send invoices, and they work from a fixed format: a code such as `A1+1`, `CF A01` or `sold 12`, or at the simplest a bare "+1" for the one item in a flash sale (EasyStore). CommentSold can even buy a waitlisted item automatically once the buyer has pre-authorised it. The nearest anyone comes to reading free text is SHOPLINE labelling comments as purchase, question, positive or negative (it doesn't create orders) and SoldLive confirming the variant by text message after the comment.
+Comment-selling tools are common: CommentSold and SoldLive in the US, SHOPLINE in Hong Kong and Taiwan, EasyStore and BigSeller in Southeast Asia. They turn comments into orders, hold carts, run waitlists and send invoices, and buyers have to follow a format: a code such as `A1+1`, `CF A01` or `sold 12`, or a bare "+1" for the one item in a flash sale.
 
-**Others need buyers to follow a format. PlusOne follows the conversation the way a person does, while the live is happening:**
+**PlusOne follows the conversation the way a person does, while the live is happening:**
 
 - "the blue one from before, M" is matched to the product the host showed earlier;
 - "change to L, don't add another" edits the order in place;
@@ -52,25 +72,13 @@ Holds, waitlists, per-person limits, reminders and invoices work the way sellers
 | Passed to the seller | 1 ("is the dress see-through?", which the shop's policies don't cover) |
 | Average time to PlusOne's reply | about 3 seconds |
 
-This is my own test chat, not data from real sellers: it shows the kind of chat PlusOne is built for, not how often real buyers write this way.
-
-## What you see
-
-**Buyers** see the live video with the chat over it and the price on a shelf label. A name is all it takes to join; PayPal brings the email and address at checkout. Everything they order in one live goes in **one parcel**, drawn as the shipping label it will become: paid items marked PAID, what's still held adding up at the bottom with the time left and one button to pay. PlusOne replies privately, in their language.
-
-**Saved PayPal and auto-pay.** At the first checkout a buyer can save their PayPal with the shop; the next order is one tap, with no PayPal window. Or they turn on auto-pay for this live, up to $50, $100 or $200: "+1 the rattan bag" is then paid within that limit, 15 seconds after the order last changed, so "and the scarf too" joins the same payment. While PlusOne is asking them something, auto-pay waits for the answer.
-
-![Auto-pay waiting: Aisha said "and the scarf too", PlusOne asked "Floral or Paisley?", and her parcel says "Auto-pay waits for your answer: paused" until she picks one](docs/images/autopay.jpg)
-
-**The seller** sees tonight's orders as three manifests on a packing table: waiting to pay, paid and ready to pack, sent. The few things only a person can decide sit on red packing tape across the top (a question the shop's policies don't answer, a refund request), with Reply right there. The host can just talk: "dress and blouse together, five dollars off" becomes a card to apply. With **Let PlusOne watch** on, whatever the host holds up to the camera goes on screen for buyers. **Ask PlusOne** sits at the bottom of the table.
-
-![The seller's packing table during a busy minute: a buyer's question on the red tape, five orders waiting to pay, one cancelled](docs/images/seller-book.jpg)
+I wrote this chat to be hard. It isn't data from real sellers.
 
 ## How it works
 
-![PlusOne architecture: buyers and the seller (real screenshots), PlusOne's web service and Render Workflows tasks on Render with Postgres, PayPal above, Claude and Deepgram below, and LiveKit carrying the host's video](docs/images/architecture.svg)
+![PlusOne architecture: the buyer's live page and the seller's console on the left, PlusOne's web service, Postgres and Render Workflows tasks inside Render's Singapore region, PayPal above, Claude and Deepgram below, and LiveKit carrying the host's video](docs/images/architecture.svg)
 
-PlusOne's own code is in yellow. Claude decides what a buyer meant; code decides price, stock and holds; an item is only sold when PayPal says the payment is COMPLETED.
+PlusOne's own code is in yellow, and the moving dots show which way data flows. Claude decides what a buyer meant; code decides price, stock and holds; an item is only sold when PayPal says the payment is COMPLETED.
 
 ![One "+1" from the chat to PAID: Aisha's message, Claude's reading in about 3 seconds, the stock held under a row lock, then either PayPal's window or auto-pay with her saved PayPal inside her limit, and PayPal's COMPLETED marking the item sold](docs/images/sequence.svg)
 
@@ -119,7 +127,7 @@ Claude (Opus 5.5) does the understanding; code does the money.
 - **After the live**: Claude reads the night's orders, stock and chat and leaves the seller a short to-do list.
 - **Ask PlusOne**: Claude with tools over tonight's orders and the PayPal Agent Toolkit; the host can also ask out loud ("Hey PlusOne, ...") while selling.
 - **Report assistant**: AG Studio's agents run on Claude through the server, with one extra tool that sends payment reminders.
-- Evals in `apps/api/src/ai/*.eval.ts` (25 chat cases, 8 host-speech cases) cover what the demo and judges will try, including Malay, Chinese, Thai, Indonesian and Singlish.
+- Evals in `apps/api/src/ai/*.eval.ts` (25 chat cases, 8 host-speech cases) include Malay, Chinese, Thai, Indonesian and Singlish.
 
 ![After the live: Claude's note for tomorrow at the top of the seller's table: who still owes and on which PayPal invoice, what sold out, what didn't move](docs/images/after-live.jpg)
 
@@ -134,25 +142,18 @@ Tasks only touch Postgres and PayPal; their live updates reach browsers through 
 
 ## AG Studio
 
-The Report tab is an AG Studio 3 page on the same kraft table: takings, money still held, units by product, stock with held and waiting counts, and every order line with custom cells (held in yellow, PAID in black, struck-through cancellations, clickable PayPal capture ids). It updates live. Its AI assistant runs AG Studio's built-in agents on Claude plus a `send_payment_reminder` tool. AG Studio is a commercial component, used here under its trial license.
+The Report tab is an AG Studio 3 page on the same kraft table: takings, money still held, units by product, stock with held and waiting counts, and every order line with custom cells (held in yellow, PAID in black, struck-through cancellations, clickable PayPal capture ids). It updates live. Its AI assistant runs AG Studio's built-in agents on Claude plus a `send_payment_reminder` tool. AG Studio is a commercial component; to run the report yourself, set your own license key as `VITE_AG_STUDIO_LICENSE` when you build the web app.
 
 ![The report with its AI assistant sending reminders](docs/images/report-ai.jpg)
 
-## APIMatic
+## Working with the PayPal SDK
 
 The PayPal code was written with the APIMatic Context Plugin for Claude Code (PayPal Server SDK skills). Where it changed the code:
 
 - `apps/api/src/paypal/client.ts`: the SDK has no timeout and no retries by default; the client sets both, and POSTs retry only when they carry a request id.
 - `describePayPalError` in the same file: reads the typed `result` versus the raw `body` the way the SDK reports them, keeping PayPal's own field names (`debug_id`), and parses the body when only the raw one arrives.
 - `apps/api/src/paypal/payments.ts`: create, capture, get and refund follow the SDK's calling conventions (one named-parameter object, SDK enums), each with a request id.
-- Saving PayPal: reading the SDK's vault model showed `permitMultiplePaymentTokens`, meant for customers who don't log in to the merchant. PlusOne's buyers never do, and on the demo every judge uses the same sandbox PayPal account, so without it they all shared one token and one buyer's "Forget it" broke everyone else's one-tap. Each buyer now gets their own token, and the vault `description` tells the buyer on PayPal's page which shop they're saving for.
-
-<details>
-<summary>The plugin at work in Claude Code (screenshot)</summary>
-
-![Claude Code calling the APIMatic PayPal plugin's typescript-getting-started, typescript-models and typescript-error-handling skills while reviewing the vault code, then a test showing two buyers had been given the same token](docs/images/apimatic-plugin.png)
-
-</details>
+- Saving PayPal: reading the SDK's vault model showed `permitMultiplePaymentTokens`, meant for customers who don't log in to the merchant. PlusOne's buyers never do, and everyone who tries the demo pays with the same sandbox PayPal account, so without it they all shared one token and one buyer's "Forget it" broke everyone else's one-tap. Each buyer now gets their own token, and the vault `description` tells the buyer on PayPal's page which shop they're saving for.
 
 ## Run locally
 
@@ -181,12 +182,11 @@ Tests: `pnpm test` (needs a `plusone_test` database: `docker exec plusone-db psq
 
 `render.yaml` is a Render Blueprint: the web service (API, Socket.IO and the built web app), the workflow service and Postgres, all in Singapore. Secrets are entered in the Render dashboard when the Blueprint is created.
 
-## Limits
+## About the demo
 
-- One demo seller and one live at a time; the live page is the seller's own, not TikTok or Facebook.
-- PayPal sandbox only, in USD.
-- The host in the hosted demo's replay is AI-generated video (made with Seedance 2.5), and the buyers in "Play a busy minute" are simulated. The demo video's narration is a synthetic voice. Every order, payment, refund and invoice is a real PayPal Sandbox call.
-- The AI asks when it can't tell, but it can still misread; every change it makes shows up on the seller's manifests and the buyer's own parcel, and buyers can correct it in chat.
+- One demo seller and one live at a time, on the seller's own live page. PayPal Sandbox only, in USD.
+- With nobody hosting, the host is AI-generated video (made with Seedance 2.5), and the buyers in "Play a busy minute" are simulated. Every order, payment, refund and invoice is a real PayPal Sandbox call.
+- Every change PlusOne makes shows up on the seller's manifests and the buyer's own parcel, and buyers can correct it in chat.
 
 ## License
 
